@@ -1,0 +1,10 @@
+streamlit
+pandas
+nltk
+transformers
+sentence-transformers
+scikit-learn
+plotly
+openpyxl
+torch --index-url https://download.pytorch.org/whl/cpu
+werkzeug
